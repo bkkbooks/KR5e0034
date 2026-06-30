@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR5e0034/ZTDZ/v1/markers/0
+seq: 0
+markers:
+  front: []
+  body:
+  - {type: paragraph-break, offset: 0, content: '
+
+
+      ', id: KR5e0034_ZTDZ_000-bkkp1}
+  back: []
+hash: sha256:abf278b44f3ad57eeaae1de840db0df3de730ac151c2b494d5f4ff42f7dd8496

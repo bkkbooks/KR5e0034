@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR5e0034/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清道類事相
+  edition:
+    short: krp
+  base_edition: HFL
+  date: '2015-08-29 02:07:10.490871'
+  source:
+    repository: kanripo
+    path: KR5e0034/KR5e0034_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+hash: sha256:39a15d837d79a3c1b48dd442dae0b27250b2996acfcfb012dac4c7cd1758001a
